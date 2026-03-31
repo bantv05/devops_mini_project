@@ -1,0 +1,53 @@
+.todo-item {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  border-left: 4px solid #667eea;
+  transition: all 0.2s;
+}
+
+.todo-item:hover { box-shadow: 0 4px 15px rgba(0,0,0,0.1); transform: translateY(-1px); }
+.todo-item.completed { border-left-color: #10b981; opacity: 0.7; }
+
+.todo-check { cursor: pointer; font-size: 1.4rem; padding-top: 2px; flex-shrink: 0; }
+
+.todo-content { flex: 1; min-width: 0; }
+
+.todo-title { margin: 0 0 4px; font-size: 1rem; color: #1e293b; font-weight: 600; }
+.todo-item.completed .todo-title { text-decoration: line-through; color: #94a3b8; }
+
+.todo-desc { margin: 0 0 6px; font-size: 0.875rem; color: #64748b; }
+.todo-date  { font-size: 0.78rem; color: #94a3b8; }
+
+.todo-actions { display: flex; gap: 6px; flex-shrink: 0; }
+
+.btn-icon {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.btn-icon:hover { background: #f1f5f9; }
+
+/* Nút Hoàn thành / Hoàn tác */
+.btn-complete {
+  padding: 6px 14px;
+  border: 2px solid #c6e7dc;
+  border-radius: 20px;
+  background: white;
+  color: #10b981;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
